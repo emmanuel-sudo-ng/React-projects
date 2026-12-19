@@ -1,7 +1,7 @@
 # 🚀 Proyectos de React usando fetching, react router, Zustand, vite y mas... 
 
 ---
-## [Proyecto #1 nasa-API]('./nasa-API')
+## [Proyecto #1 nasa-API](nasa-API)
 - Dashboard interactivos, busquedas etc...construido con **React**, **TypeScript** y **Vite**, consumiendo múltiples APIs oficiales de la NASA en tiempo real.
 
 ###✨ Módulos incluidos
