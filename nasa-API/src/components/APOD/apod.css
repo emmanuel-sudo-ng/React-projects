@@ -1,0 +1,164 @@
+
+.apod-page {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+#rango-fechas-form {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--nasa-blue-light);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 2rem;
+  box-shadow: var(--shadow-card);
+}
+
+#rango-fechas-form fieldset {
+  border: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1.25rem;
+}
+
+#rango-fechas-form legend {
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border-subtle);
+  letter-spacing: -0.01em;
+}
+
+
+.date-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1 1 200px;
+}
+
+#rango-fechas-form label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+
+#rango-fechas-form input[type='date'] {
+  width: 100%;
+  font-family: var(--font-mono);
+  color-scheme: dark; 
+}
+
+#rango-fechas-form button[type='submit'] {
+  background-color: var(--nasa-blue);
+  border-color: var(--nasa-blue-light);
+  color: var(--text-primary);
+  padding: 0.68rem 1.5rem;
+  font-weight: 600;
+  flex: 0 1 auto;
+}
+
+#rango-fechas-form button[type='submit']:hover {
+  background-color: var(--nasa-blue-light);
+  transform: translateY(-1px);
+}
+
+
+.apod-loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 220px;
+}
+
+.apod-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.apod-pagination button {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 0.75rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.apod-pagination button:hover {
+  background-color: var(--nasa-blue);
+  border-color: var(--nasa-blue-light);
+  transform: translateY(-2px);
+}
+
+
+@media (max-width: 600px) {
+  #rango-fechas-form {
+    padding: 1.25rem;
+  }
+
+  #rango-fechas-form button[type='submit'] {
+    width: 100%;
+  }
+}
+
+.pagination-numbers {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 2rem;
+}
+
+.pagination-numbers button {
+  min-width: 38px;
+  height: 38px;
+  padding: 0 0.75rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+}
+
+.pagination-numbers button:hover:not(:disabled) {
+  background-color: var(--bg-surface-elevated);
+  border-color: var(--nasa-blue-light);
+  color: var(--text-primary);
+}
+
+.pagination-numbers button.active {
+  background-color: var(--nasa-blue);
+  border-color: var(--nasa-blue-light);
+  color: var(--text-primary);
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.35);
+}
+
+.pagination-numbers button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pagination-dots {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  padding: 0 0.35rem;
+  user-select: none;
+}

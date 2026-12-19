@@ -1,0 +1,211 @@
+
+
+.images {
+  width: 100%;
+  height: auto;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  align-items: start;
+}
+
+.media-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  height: 400px;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 0.65rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.media-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--nasa-blue-light);
+}
+
+/* === IMAGEN Y VIDEO (MÁS ALTOS PARA TARJETA DE 400PX) === */
+.media-card img,
+.media-card video {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-space);
+  display: block;
+  flex-shrink: 0;
+}
+
+/* === BOTÓN NORMAL PARA REPRODUCIR VIDEO / AUDIO === */
+.media-card button {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: var(--nasa-blue);
+  border: 1px solid var(--nasa-blue-light);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+}
+
+.media-card button:hover {
+  background-color: var(--nasa-blue-light);
+  transform: translateY(-1px);
+}
+
+.media-card audio {
+  width: 100%;
+  height: 40px;
+  color-scheme: dark;
+}
+
+.media-card p {
+  margin-top: auto;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--nasa-blue-light);
+}
+
+.media-card h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  color: var(--text-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+
+.images-page {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.25rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.search-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--nasa-blue-light);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 2rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.search-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.search-box label {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.search-box input[type='text'] {
+  width: 100%;
+  font-size: 1rem;
+  padding: 0.8rem 1.1rem;
+  background-color: var(--bg-space);
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.filters h3 {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-right: 0.35rem;
+}
+
+.filters button {
+  background-color: var(--bg-space);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.88rem;
+}
+
+.filters button:hover {
+  background-color: var(--bg-surface-elevated);
+  border-color: var(--nasa-blue-light);
+  color: var(--text-primary);
+}
+
+.filters button.active {
+  background-color: var(--nasa-blue);
+  border-color: var(--nasa-blue-light);
+  color: var(--text-primary);
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+  background-color: var(--bg-surface);
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius-lg);
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.images-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.images-pagination button {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 0.75rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.images-pagination button:hover {
+  background-color: var(--nasa-blue);
+  border-color: var(--nasa-blue-light);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .search-panel {
+    padding: 1.25rem;
+  }
+}

@@ -1,0 +1,254 @@
+.neows-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.25rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.neows-header {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--mars-accent);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.neows-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--mars-accent);
+}
+
+.neows-header h1 {
+  font-size: 1.85rem;
+  margin: 0.3rem 0;
+  color: var(--text-primary);
+}
+
+.neows-header p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.neows-controls {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.control-group label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.hazard-toggle {
+  background-color: var(--bg-space);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  padding: 0.65rem 1.15rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.hazard-toggle:hover {
+  border-color: var(--mars-accent);
+  color: var(--text-primary);
+}
+
+.hazard-toggle.active {
+  background-color: rgba(249, 115, 22, 0.16);
+  border-color: var(--mars-accent);
+  color: var(--mars-accent);
+}
+
+/* === TARJETAS KPI === */
+.neows-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.15rem;
+}
+
+.kpi-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.kpi-card span {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.kpi-card strong {
+  font-family: var(--font-mono);
+  font-size: 1.85rem;
+  color: var(--text-primary);
+}
+
+.kpi-card small {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.kpi-card.kpi-alert {
+  border-color: rgba(249, 115, 22, 0.45);
+  background: linear-gradient(
+    145deg,
+    rgba(249, 115, 22, 0.1) 0%,
+    var(--bg-surface) 70%
+  );
+}
+
+.kpi-card.kpi-alert strong {
+  color: var(--mars-accent);
+}
+
+/* === TABLA DE TELEMETRÍA === */
+.telemetry-table-wrapper {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+}
+
+.telemetry-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 720px;
+}
+
+.telemetry-table thead {
+  background-color: var(--bg-space);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.telemetry-table th {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  padding: 1rem 1.25rem;
+}
+
+.telemetry-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+
+.telemetry-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.telemetry-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.telemetry-table tbody tr:hover {
+  background-color: var(--bg-surface-elevated);
+}
+
+.telemetry-table tbody tr.row-hazardous {
+  background-color: rgba(249, 115, 22, 0.05);
+}
+
+/* Celdas */
+.neo-name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.neo-name a {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.96rem;
+}
+
+.neo-name a:hover {
+  color: var(--nasa-blue-light);
+}
+
+.neo-name span {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.mono-cell {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.mono-cell strong {
+  display: block;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.sub-metric {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Badges de Estado */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.status-badge.safe {
+  background-color: rgba(52, 211, 153, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.status-badge.danger {
+  background-color: rgba(249, 115, 22, 0.15);
+  color: var(--mars-accent);
+  border: 1px solid rgba(249, 115, 22, 0.4);
+}
+
+.neows-empty {
+  text-align: center;
+  padding: 3rem;
+  background-color: var(--bg-surface);
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius-lg);
+  color: var(--text-muted);
+}

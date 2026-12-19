@@ -1,0 +1,190 @@
+.home-container {
+  max-width: 1200px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* === HERO BANNER === */
+.home-hero {
+  background: radial-gradient(
+      circle at top right,
+      rgba(59, 130, 246, 0.16),
+      transparent 55%
+    ),
+    var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--nasa-blue-light);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2.5rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.15rem;
+}
+
+.mission-badge {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: #34d399;
+  background-color: rgba(52, 211, 153, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+.home-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  color: var(--text-primary);
+}
+
+.home-hero p {
+  max-width: 68ch;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--nasa-blue);
+  border: 1px solid var(--nasa-blue-light);
+  color: var(--text-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--nasa-blue-light);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: var(--bg-space);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.btn-secondary:hover {
+  border-color: var(--nasa-blue-light);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+/* === GRID DE MÓDULOS === */
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.module-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--nasa-blue-light);
+  box-shadow: 0 14px 30px -10px rgba(59, 130, 246, 0.25);
+}
+
+/* Variación temática para Marte */
+.module-card.mars-module:hover {
+  border-color: var(--mars-accent);
+  box-shadow: 0 14px 30px -10px rgba(249, 115, 22, 0.22);
+}
+
+.module-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--nasa-blue-light);
+}
+
+.module-tag.mars-tag {
+  color: var(--mars-accent);
+}
+
+.module-card h2 {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.module-card p {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.module-link {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* === BARRA INFERIOR DE TELEMETRÍA === */
+.home-telemetry-bar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.75rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.home-telemetry-bar div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.home-telemetry-bar strong {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+}
+
+.home-telemetry-bar span {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  color: var(--nasa-blue-light);
+}
+
+@media (max-width: 640px) {
+  .home-hero {
+    padding: 2rem 1.4rem;
+  }
+}
