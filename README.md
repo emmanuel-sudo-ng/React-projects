@@ -4,7 +4,7 @@
 ## [Proyecto #1 nasa-API](./nasa-API)
 - Dashboard interactivos, busquedas etc...construido con **React**, **TypeScript** y **Vite**, consumiendo múltiples APIs oficiales de la NASA en tiempo real.
 
-###✨ Módulos incluidos
+### ✨ Módulos incluidos
 
 - **APOD (Astronomy Picture of the Day):** Galería astronómica con filtro por rango de fechas, paginación numérica dinámica (`X-WP-TotalPages`) y vista de detalle.
 - **EPIC (Observatorio Terrestre):** Visualizador de disco completo de la Tierra desde el satélite DSCOVR (Punto Lagrange L1) con selector de fecha, telemetría orbital y precarga de imágenes en segundo plano para transiciones fluidas.
@@ -15,8 +15,8 @@
 
 - **React 18+ / TypeScript / Vite**
 - **React Router DOM** con code splitting
-- **Custom Hooks** (`useNasaMedia`, `useMediaAsset`, `useDebounce`)
-- **Optimización de imágenes** vía `wsrv.nl` (conversión a WebP y redimensionamiento al vuelo)
+- **Custom Hooks** 
+- **Optimización de imágenes** vía `wsrv.nl`
 - Diseño responsivo en modo oscuro con estética de centro de control de la NASA y tipografía monoespaciada para datos numéricos.
 
 ### Ejecucion
@@ -43,6 +43,16 @@
    ```
 
 ---
+## [Proyecto #2 Fetching de Datos](./fetching-datos)
+### Crea una tabla de usuarios usando la API de [randomuser](https://randomuser.me/) usando estados filtros etc. (No necesitas una API key)
+
+### 🛠️ Tecnologías y arquitectura
+- **React 18+ / TypeScript / Vite**
+
+### como en los demás proyectos solo es necesario que instales las dependencias y despues inicia el servidor de desarrollo
+
+
+
 
 # ⚙️ Configuración local
 
